@@ -1,0 +1,4 @@
+Username,Email,TargetCareer,ATSScore,CareerReadiness,SkillsCount,MatchingSkills,MissingSkills,MockInterviewRole,MockInterviewScore,Timestamp
+insha_test,insha@example.com,Software Engineering,90,64,13,"Python, DSA, SQL, Git, GitHub","Java, System Design, OOPs, DBMS",Software Developer,86,2026-06-03 16:44:33
+harsh,harsh@gmail.com,AI/ML,58,46,7,"Python, Machine Learning, Deep Learning, NumPy","TensorFlow, PyTorch, SQL, Pandas, Statistics, Scikit-Learn",,,2026-06-03 11:59:49
+insha,insha@example.comin,Data Science,56,35,6,"Python, Machine Learning","SQL, Tableau, Pandas, Statistics, Data Visualization, PowerBI, NumPy, Excel",Data Analyst,74,2026-06-05 17:32:04
